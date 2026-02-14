@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="carta.css">
+</head>
+<body>
+   <div class="sobre-contenedor" id="envelope" onclick="abrirCarta()">
+        <div class="sobre-tapa"></div>
+            <div class="corazon-click">❤️</div> 
+                <div class="carta">
+                    <div class="texto-carta">
+                Wa si estas leyendo esto eres gay digo es porque eres mi amorcito,bueno bro primeramente
+                Feliz San Valentin jijijija, el primero que celebro la verda y bueno 
+                que bueno que sea con el amor de mi vida Bianca Aissa Gutierrez Cardenas,
+                mi futura doctora, a la uno que voy a acudir cuando tenga gripe o me de fiebre xD,
+                espero un tratamiento especial bro <br> <br>
+            
+                Hoy cumplimos 100 días bro los mejores de mis 16 años XD. Cada día contigo es un full mate de risas, dar cringe, ya sea nose con tus reels de insta o bueno tu gachalife 
+                y bueno el hecho de hablar cada dia pues no, conviertes mis dia negros en blancos, captas XD?.
+                Bueno queria recordarte que te quiero mucho la verda, en poco tiempo te has vuelto alguien
+                indipensable para mi, demasiado importante, que sin tí la verda no se que haria =c 
+                pero afortunadamente estas ahi para mi y es algo que valoro mucho, por que bueno en esta
+                modernidad liquida las cosas tan demasiado raras en el tema de formar relaciones, y bueno
+                hacer una conexión contigo es lo mejor que me ha pasado, se que eres un amor como persona, 
+                eso que todavia estas en desarrollo, ya me imagino a ti de adulta "fueguito" estoy seguro
+                que alcanzaras todo lo que te propones, y bueno quisiera acompañarte en todo ese proceso jijijija
+                como tu compañero fiel Diego, aunque bueno no puedo ofrecer mucho xd pero lo intentare 
+                el que arriesga no gana como dicen.<br><br>
+                Bueno la verda el futuro es algo incierto y algunas veces me da un poco de inseguridad pero lo que 
+                estoy seguro que como estamos avanzando estamos llendo en buen camino, no soy psicologo pero lo percibo asi 
+                no se como lo percibiras tu, pero yo nos veo para toda una vida jijijija, obviamente tendremos problemas a veces
+                no todos los dias seran color de rosas, obviamente tendremos desacuerdos o bueno discusiones talve, el hecho es 
+                permanecer juntos a pesar de todo ello, depositando la confianza en el otro y bueno siempre comunicandonos jijijija.
+                Quiero que seas con la que quiero compartir toda mi vida ¿Pa cuando la boda? XD, y bueno toda esta vida, y si hay mas
+                por que no en las demas vidas tambien? Yo si acepto jijijija, espero que para ti tambien.
+                <br> <br>
+                Quiero que sepas que te amo muchísimo, y bueno mas cosas xD pero ya lo debes saber
+                pero bueno siempre hacertelo recordar no?. Bueno la proxima que nos veamos jijijija lo vale a valer
+                siempre lo vale si estar contigo, aunque digas algunas veces que tas rara o nose algo asi, o bueno
+                que te sientas mini depre y talvez me digas que vaya a hacer mis cosas, pues perdon bro pero no hare caso,
+                sere muy insistente si se trata de ti quiero saber que te pasa y quiero alegrar tus dias, lo que siempre procuro es tu bienestar,
+                todas las cosas que haria por ti bro, mi terroncito de azucar. 
+                <br> <br>
+                Bueno creo que ya lo termino Bianca, me gusta demostrar mi amor
+                hacia ti obvio lo digo mas por palabras cuando me dices "Pura boca" XDD, pero en si me gusta mas demostrarlo por acciones y eso 
+                es lo que intentare. Gracias por leer Bianca, te quiero mucho.
+                <br><br>
+                Con todo mi cariño,<br>
+                Tu Ratita 😉
+                <br>
+                Postdata: Hugi y Blanca estan en buenas manos jijijija ❤️
+            </div>
+        </div>
+    </div>
+
+<div class="seccion-descarga">
+    <p style="font-family: 'Poppins', sans-serif; font-size: 0.8rem; color: #888;">Tengo algo más para ti bro (no te mueras de cringe)</p>
+    <a href="ParaMiAmorcito.mp4" download="MiVideito.mp4" class="boton-descarga">
+        Toca aca bro🎥
+    </a>
+</div>
+
+
+    <script>
+        function CosaQueLlueve() {
+            const mensajes = [
+                "Ya quiero conocer a mi suegro", "¿Go jugar roblox?", "Di que si",
+                "Te amo jijijija", "IG de la guapota", "Aña Aña", "¿Pa cuando la boda?", 
+                "❤️", "Queres ser mi tilina?", "Eres mi todo bro",
+                "Es que te vi y dije IG de la minita", "Gay el que diga que no",
+                "Por ti seria batman, baby", "¿que son 20.7 km?", "¿Go Mall del sur?",
+                "Go Mall Pucuchuco?", "Esa mi doctora Gutierrez", "¿me das un abrazito?",
+                "me das un besito?", "Gracias por todo Profe Nando", "Quieres plantar un arbol genealogico?",
+                "No soy movistar pero seria tu mejor compañia", "Pareces el sol, porque me derrito por ti",
+                "Wakey Wakey It's time for school", "Tamos conectados bro", "YoSoyProyTuFlop", "doctoro Gutierrez"
+            ];
+
+            const span = document.createElement("span");
+            span.classList.add("texto-lluvia");
+            const mensajeAleatorio = mensajes[Math.floor(Math.random() * mensajes.length)];
+            span.innerText = mensajeAleatorio;
+            
+            span.style.left = Math.random() * 100 + "vw";
+            span.style.animationDuration = Math.random() * 4 + 3 + "s"; 
+            span.style.fontSize = Math.random() * 10 + 15 + "px"; 
+            
+            document.body.appendChild(span);
+            setTimeout(() => { span.remove(); }, 6000);
+        }
+        setInterval(CosaQueLlueve, 500);
+        
+        function abrirCarta() {
+            document.getElementById('envelope').classList.toggle('sobre-abierto');
+        }
+    </script>
+</body>
+
+
+</html>

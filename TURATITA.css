@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0); /* Rosa pastel a naranja suave */
+  font-family: 'Poppins', sans-serif; 
+  overflow: hidden;
+
+}
+
+
+.pregunta {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 400px;
+    z-index: 10;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+button:hover {
+  transform: scale(1.1);
+}
+
+#YES {
+  background-color: #ff4d6d;
+  color: white;
+  margin-right: 10px;
+}
+
+#NO {
+  background-color: #dee2e6;
+  color: #495057;
+}
+
+.texto-lluvia {
+  position: fixed;
+  top: -10vh;
+  color: #ff4d6d; 
+  font-family: 'Dancing Script', cursive;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+  animation: caer linear forwards;
+  opacity: 0.8;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); 
+
+  }
+
+@keyframes caer {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(10deg); 
+  }
+}
+

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="TURATITA.css">
+</head>
+
+<body>
+    <div class="pregunta" id="contenedor">
+        <h1>❤️¿Quieres ser mi San Valentin?❤️</h1>
+        <div class="button">
+            <button id="YES">Shi☺️</button>
+            <button id="NO">Ño😢</button>
+        </div>
+    </div> <div id="pantalla-mensaje" class="pregunta" style="display: none; text-align: center;">
+        <h1>Sabia que dirias que shi obvio bro ❤️</h1>
+        <p>Todo Ingeniero necesita a su doctora</p>
+        <button id="btn-continuar" style="background-color: #ff4d6d; color: white; margin-top: 20px; padding: 10px 20px; border: none; border-radius: 20px; cursor: pointer;">
+            Este botón necesita cariño
+        </button>
+    </div>
+
+<script>
+        function CosaQueLlueve() {
+            const mensajes = [
+                "Ya quiero conocer a mi suegro", "¿Go jugar roblox?", "Di que si",
+                "Te amo jijijija", "IG de la guapota", "Aña Aña", "¿Pa cuando la boda?", 
+                "❤️", "Queres ser mi tilina?", "Eres mi todo bro",
+                "Es que te vi y dije IG de la minita", "Gay el que diga que no",
+                "Por ti seria batman, baby", "¿que son 20.7 km?", "¿Go Mall del sur?",
+                "Go Mall Pucuchuco?", "Esa mi doctora Gutierrez", "¿me das un abrazito?",
+                "me das un besito?", "Gracias por todo Profe Nando", "Quieres plantar un arbol genealogico?",
+                "No soy movistar pero seria tu mejor compañia", "Pareces el sol, porque me derrito por ti",
+                "Wakey Wakey It's time for school", "Tamos conectados bro", "YoSoyProyTuFlop", "doctoro Gutierrez"
+            ];
+
+            const span = document.createElement("span");
+            span.classList.add("texto-lluvia");
+            const mensajeAleatorio = mensajes[Math.floor(Math.random() * mensajes.length)];
+            span.innerText = mensajeAleatorio;
+            
+            span.style.left = Math.random() * 100 + "vw";
+            span.style.animationDuration = Math.random() * 4 + 3 + "s"; 
+            span.style.fontSize = Math.random() * 10 + 15 + "px"; 
+            
+            document.body.appendChild(span);
+            setTimeout(() => { span.remove(); }, 6000);
+        }
+        setInterval(CosaQueLlueve, 500);
+
+        const btnSi = document.querySelector("#YES");
+        const btnNo = document.querySelector("#NO");
+
+const frasesNo = [
+    "Como que ÑO?😡",
+    "Bro tomate tu tiempo...🥺",
+    "BROOOOOOOOOO🤬",
+    "Di que si...😢",
+    "No me quieres verdad?💔",
+    "Después de estos 100 dias😭",
+    "Esta bien😿",
+    "Te voy a migajear😼",
+    "Y Hugi🐶​?",
+    "No sigas intentando😠",
+    "No te dejare😈",
+    "Y Rosie =(?",
+    "Publicare tu contenido🙀",
+    "y Blanca🐱​?",
+    "Te aburriste de mi no?💔",
+    "Beshito?",
+    "Abrazito",
+    "Osooo que lo tu ta haciendo oso",
+    "Eyeyeyeyey bro",
+    "¿Pura Boca? XD",
+    "Para que tener enemigos...",
+    "Que diria profe Andrey?",
+    "Y el Tio Borracho?",
+    "Que diria profe Nando",
+];
+
+function cambiarTexto() {
+    const fraseAleatoria = frasesNo[Math.floor(Math.random() * frasesNo.length)];
+    
+    btnNo.innerText = fraseAleatoria;
+}
+
+btnNo.addEventListener("click", (e) => {
+    e.preventDefault(); 
+    cambiarTexto();
+});
+
+
+const contenedorOriginal = document.getElementById("contenedor");
+const pantallaMensaje = document.getElementById("pantalla-mensaje");
+const btnContinuar = document.querySelector("#btn-continuar");
+
+btnSi.addEventListener("click", () => {
+
+    document.body.style.background = "#ffafbd"; 
+    contenedorOriginal.style.display = "none";
+
+    pantallaMensaje.style.display = "block";
+});
+
+
+btnContinuar.addEventListener("click", () => {
+    
+    window.location.href = "carta.html"; 
+});
+    </script>
+</body>
+</html>

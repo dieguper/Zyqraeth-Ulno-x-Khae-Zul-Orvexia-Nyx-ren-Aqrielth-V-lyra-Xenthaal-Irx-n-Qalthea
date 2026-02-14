@@ -1,0 +1,132 @@
+body {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #ffafbd;
+        font-family: 'Poppins', sans-serif;
+        overflow: hidden;
+    }
+    .texto-lluvia {
+  position: fixed;
+  top: -10vh;
+  color: #ff4d6d; 
+  font-family: 'Dancing Script', cursive;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+  animation: caer linear forwards;
+  opacity: 0.8;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); 
+
+  }
+
+@keyframes caer {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(10deg); 
+  }
+}
+
+    .sobre-contenedor {
+        position: relative;
+        width: 320px;
+        height: 220px;
+        background-color: #f08080;
+        cursor: pointer;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+    }
+
+    .sobre-tapa {
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-left: 160px solid transparent;
+        border-right: 160px solid transparent;
+        border-top: 110px solid #cd5c5c;
+        z-index: 4; 
+        transition: transform 0.6s ease-in-out, z-index 0.1s 0.3s;
+        transform-origin: top;
+    }
+
+    .sobre-abierto .sobre-tapa {
+        transform: rotateX(180deg);
+        z-index: 1; 
+    }
+
+    .carta {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        width: 300px;
+        height: 200px;
+        background-color: rgb(255, 255, 255);
+        padding: 20px;
+        box-sizing: border-box;
+        transition: transform 0.8s ease-in-out, height 0.8s;
+        z-index: 2;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        overflow-y: auto; 
+    }
+
+    .sobre-abierto .carta {
+        transform: translateY(0px); 
+        height: 320px; 
+        z-index: 6; 
+    }
+
+    .texto-carta {
+        font-family: 'Dancing Script', cursive;
+        font-size: 1.1rem;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .corazon-click {
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 3rem;
+        z-index: 6;
+        transition: opacity 0.3s;
+    }
+
+    .sobre-abierto .corazon-click {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+.seccion-descarga {
+    margin-top: 30px;
+    padding-top: 20px;
+    margin-left: 50px;
+    border-top: 1px dashed #ffafbd; 
+    text-align: center;
+}
+
+.boton-descarga {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff4d6d, #ff758f);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: all 0.3s ease;
+}
+
+.boton-descarga:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 77, 109, 0.6);
+    background: linear-gradient(135deg, #ff758f, #ff4d6d);
+}
